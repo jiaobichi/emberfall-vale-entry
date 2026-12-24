@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Vale — an open-world courier adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Emberfall Vale game canvas"></canvas>
+  <section id="title-card">
+    <p class="eyebrow">AN OPEN-WORLD COURIER ADVENTURE</p>
+    <h1>Emberfall Vale</h1>
+    <p class="lede">Carry the last ember lantern across a living vale — on foot or by
+      bramble-cart — from Ember Village to the lighthouse, the observatory and the
+      beacon on Sunspire Peak.</p>
+    <button id="play-button" type="button">Begin the journey</button>
+    <p class="controls-line">WASD move · Shift sprint · E talk / interact · F drive cart ·
+      M map · Click set waypoint · Wheel zoom</p>
+  </section>
+  <button id="sound-button" type="button" aria-label="Toggle sound">Sound: on</button>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
